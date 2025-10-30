@@ -12,7 +12,7 @@ card.innerHTML = /*html*/`
   </section>
 
   <section class='info'>
-    <p class='name'>asd</p>
+    <p class='name'>Please wait for everything to load..</p>
     <p class='add'><span style='font-weight: 500;' class='mainAdd'>address 123...</span> <span class='others'>123</span></p>
   </section>
 

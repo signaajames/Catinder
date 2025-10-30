@@ -287,3 +287,103 @@ a {
 #right {
   color: chartreuse
 }
+
+/* ==========================
+   Responsive adjustments
+   ========================== */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Hide sidebar on small screens to avoid crowding */
+  #sidebar {
+    display: none;
+  }
+
+  /* Card scales to viewport width and sits near top */
+  .cat-card {
+    width: min(92vw, 420px);
+    height: auto;
+    margin: 0;
+    inset: auto; /* reset fixed centering */
+    left: 50%;
+    top: 16px;
+    right: auto;
+    bottom: auto;
+    transform: translate(-50%, 0);
+  }
+
+  .profile {
+    width: 100%;
+    height: auto;
+  }
+
+  .image {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .info {
+    padding: 12px 16px;
+  }
+
+  .name {
+    font-size: 1.1rem;
+  }
+
+  .buttons {
+    gap: 16px;
+    padding-bottom: 12px;
+  }
+
+  .buttons button {
+    width: 80px;
+    height: 80px;
+  }
+
+  .buttons button:hover {
+    width: 80px;
+    height: 80px;
+  }
+
+  .buttons button svg {
+    width: 36px;
+    height: 36px;
+  }
+
+  /* Help box sits at bottom and scales */
+  .help {
+    width: min(92vw, 420px);
+    inset: auto;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    font-size: 14px;
+  }
+
+  /* Popup scales to viewport and scrolls if needed */
+  .popup {
+    width: min(92vw, 500px);
+    height: auto;
+    max-height: 80vh;
+    overflow: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  .buttons button {
+    width: 68px;
+    height: 68px;
+  }
+
+  .buttons button svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .name {
+    font-size: 1rem;
+  }
+}
